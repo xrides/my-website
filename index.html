@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Landing</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header button {
+    padding: 15px 25px;
+    background: white;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Создаём сайты, которые продают</h1>
+    <p>Современный дизайн и быстрый результат</p>
+    <button onclick="contact()">Связаться</button>
+</header>
+
+<section>
+    <h2>Наши услуги</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Лендинг</h3>
+            <p>Одностраничный сайт под ключ</p>
+        </div>
+        <div class="card">
+            <h3>Дизайн</h3>
+            <p>Современный и стильный</p>
+        </div>
+        <div class="card">
+            <h3>Поддержка</h3>
+            <p>Поможем запустить</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Почему мы?</h2>
+    <p>Быстро, красиво и доступно</p>
+</section>
+
+<footer>
+    <p>© 2026 Все права защищены</p>
+</footer>
+
+<script>
+function contact() {
+    alert("Напишите нам в Telegram / WhatsApp");
+}
+</script>
+
+</body>
+</html>
